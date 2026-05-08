@@ -1,6 +1,6 @@
 module github.com/yoursunny/ndpresponder
 
-go 1.23
+go 1.23.0
 
 require (
 	github.com/fsouza/go-dockerclient v1.12.0
@@ -9,8 +9,8 @@ require (
 	github.com/vishvananda/netlink v1.3.0
 	go.uber.org/zap v1.27.0
 	go4.org/netipx v0.0.0-20231129151722-fdeea329fbba
-	golang.org/x/net v0.32.0
-	golang.org/x/sys v0.28.0
+	golang.org/x/net v0.38.0
+	golang.org/x/sys v0.31.0
 )
 
 require (
